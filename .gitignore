@@ -1,0 +1,18 @@
+# Keil build outputs
+master/Objects/
+master/Listings/
+*.axf
+*.map
+*.lnp
+*.dep
+*.bak
+*.o
+*.d
+
+# Keil logs
+master/.vscode/keil-assistant.log
+master/.vscode/uv4.log.lock
+
+# Keil auto-generated
+*.uvguix.*
+EventRecorderStub.scvd

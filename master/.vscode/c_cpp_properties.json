@@ -1,0 +1,37 @@
+{
+    "configurations": [
+        {
+            "name": "Target_1",
+            "includePath": [
+                "C:\\Keil_v5\\ARM\\ARMCLANG\\include",
+                "C:\\Keil_v5\\ARM\\Packs\\ARM\\CMSIS\\6.2.0\\CMSIS\\Core\\Include",
+             
+                "C:\\ti\\TivaWare_C_Series-2.2.0.295",
+                "C:\\ti\\TivaWare_C_Series-2.2.0.295\\inc",
+                "C:\\ti\\TivaWare_C_Series-2.2.0.295\\driverlib",
+                "C:\\Users\\Khaled\\OneDrive\\Bureau\\my_ee319k_projects\\shared",
+                "C:\\Users\\Khaled\\OneDrive\\Bureau\\my_ee319k_projects\\lessons\\lesson05"
+            ],
+            "defines": [
+                "PART_TM4C123GH6PM",
+                "TARGET_IS_TM4C123_RB1",
+                "__alignof__(x)=",
+                "__asm(x)=",
+                "__asm__(x)=",
+                "__forceinline=",
+                "__restrict=",
+                "__volatile__=",
+                "__inline=",
+                "__inline__=",
+                "__declspec(x)=",
+                "__attribute__(x)=",
+                "__GNUC__=4",
+                "__GNUC_MINOR__=2",
+                "__GNUC_PATCHLEVEL__=1"
+            ],
+            "intelliSenseMode": "clang-arm",
+            "compilerPath": "C:\\Keil_v5\\ARM\\ARMCLANG\\bin\\armclang.exe"
+        }
+    ],
+    "version": 4
+}
